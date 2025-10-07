@@ -1,0 +1,159 @@
+current directory: /opt/metasploit-framework/embedded/lib/ruby/gems/3.4.0/gems/eventmachine-1.2.7/ext/fastfilereader
+/opt/metasploit-framework/embedded/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /opt/metasploit-framework/embedded/lib/ruby/gems/3.4.0/gems/eventmachine-1.2.7/ext/fastfilereader
+make -j4 DESTDIR\= sitearchdir\=./.gem.20251006-90944-ne2x70 sitelibdir\=./.gem.20251006-90944-ne2x70 clean
+
+current directory: /opt/metasploit-framework/embedded/lib/ruby/gems/3.4.0/gems/eventmachine-1.2.7/ext/fastfilereader
+make -j4 DESTDIR\= sitearchdir\=./.gem.20251006-90944-ne2x70 sitelibdir\=./.gem.20251006-90944-ne2x70
+compiling mapper.cpp
+compiling rubymain.cpp
+In file included from /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core.h:27:0,
+                 from /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/ruby.h:29,
+                 from /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby.h:38,
+                 from rubymain.cpp:25:
+rubymain.cpp: In function 'VALUE mapper_new(VALUE, VALUE)':
+/opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:361:31: warning: 'VALUE rb_data_object_wrap_warning(VALUE, void*, RUBY_DATA_FUNC, RUBY_DATA_FUNC)' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:293): by TypedData [-Wdeprecated-declarations]
+ #define rb_data_object_wrap_1 rb_data_object_wrap_warning
+                               ^
+/opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:49:35: note: in expansion of macro 'rb_data_object_wrap_1'
+ #define RBIMPL_MACRO_SELECT(x, y) x ## y
+                                   ^
+/opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:50:35: note: in expansion of macro 'RBIMPL_MACRO_SELECT'
+ #define RUBY_MACRO_SELECT(x, y)   RBIMPL_MACRO_SELECT(x, y)
+                                   ^
+/opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:363:31: note: in expansion of macro 'RUBY_MACRO_SELECT'
+ #define rb_data_object_wrap   RUBY_MACRO_SELECT(rb_data_object_wrap_2, RUBY_UNTYPED_DATA_WARNING)
+                               ^
+/opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:363:49: note: in expansion of macro 'rb_data_object_wrap_2'
+ #define rb_data_object_wrap   RUBY_MACRO_SELECT(rb_data_object_wrap_2, RUBY_UNTYPED_DATA_WARNING)
+                                                 ^
+/opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:199:5: note: in expansion of macro 'rb_data_object_wrap'
+     rb_data_object_wrap(                          \
+     ^
+rubymain.cpp:53:12: note: in expansion of macro 'Data_Wrap_Struct'
+  VALUE v = Data_Wrap_Struct (Mapper, 0, mapper_dt, (void*)m);
+            ^
+/opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:203:31: warning: 'VALUE rb_data_object_wrap_warning(VALUE, void*, RUBY_DATA_FUNC, RUBY_DATA_FUNC)' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:293): by TypedData [-Wdeprecated-declarations]
+         RBIMPL_DATA_FUNC(free))
+                               ^
+rubymain.cpp:53:12: note: in expansion of macro 'Data_Wrap_Struct'
+  VALUE v = Data_Wrap_Struct (Mapper, 0, mapper_dt, (void*)m);
+            ^
+In file included from /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/assume.h:29:0,
+                 from /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/backward/2/assume.h:24,
+                 from /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/defines.h:72,
+                 from /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/ruby.h:25,
+                 from /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby.h:38,
+                 from rubymain.cpp:25:
+rubymain.cpp: In function 'VALUE mapper_get_chunk(VALUE, VALUE, VALUE)':
+/opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:365:31: warning: 'void* rb_data_object_get_warning(VALUE)' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+ #define rb_data_object_get_1  rb_data_object_get_warning
+                               ^
+/opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/cast.h:36:29: note: in definition of macro 'RBIMPL_CAST'
+ # define RBIMPL_CAST(expr) (expr)
+                             ^
+/opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:49:35: note: in expansion of macro 'rb_data_object_get_1'
+ #define RBIMPL_MACRO_SELECT(x, y) x ## y
+                                   ^
+/opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:50:35: note: in expansion of macro 'RBIMPL_MACRO_SELECT'
+ #define RUBY_MACRO_SELECT(x, y)   RBIMPL_MACRO_SELECT(x, y)
+                                   ^
+/opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:367:31: note: in expansion of macro 'RUBY_MACRO_SELECT'
+ #define rb_data_object_get    RUBY_MACRO_SELECT(rb_data_object_get_2, RUBY_UNTYPED_DATA_WARNING)
+                               ^
+/opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:367:49: note: in expansion of macro 'rb_data_object_get_2'
+ #define rb_data_object_get    RUBY_MACRO_SELECT(rb_data_object_get_2, RUBY_UNTYPED_DATA_WARNING)
+                                                 ^
+/opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:275:34: note: in expansion of macro 'rb_data_object_get'
+     ((sval) = RBIMPL_CAST((type*)rb_data_object_get(obj)))
+                                  ^
+rubymain.cpp:65:2: note: in expansion of macro 'Data_Get_Struct'
+  Data_Get_Struct (self, Mapper_t, m);
+  ^
+/opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:275:56: warning: 'void* rb_data_object_get_warning(VALUE)' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+     ((sval) = RBIMPL_CAST((type*)rb_data_object_get(obj)))
+                                                        ^
+/opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/cast.h:36:29: note: in definition of macro 'RBIMPL_CAST'
+ # define RBIMPL_CAST(expr) (expr)
+                             ^
+rubymain.cpp:65:2: note: in expansion of macro 'Data_Get_Struct'
+  Data_Get_Struct (self, Mapper_t, m);
+  ^
+rubymain.cpp: In function 'VALUE mapper_close(VALUE)':
+/opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:365:31: warning: 'void* rb_data_object_get_warning(VALUE)' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+ #define rb_data_object_get_1  rb_data_object_get_warning
+                               ^
+/opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/cast.h:36:29: note: in definition of macro 'RBIMPL_CAST'
+ # define RBIMPL_CAST(expr) (expr)
+                             ^
+/opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:49:35: note: in expansion of macro 'rb_data_object_get_1'
+ #define RBIMPL_MACRO_SELECT(x, y) x ## y
+                                   ^
+/opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:50:35: note: in expansion of macro 'RBIMPL_MACRO_SELECT'
+ #define RUBY_MACRO_SELECT(x, y)   RBIMPL_MACRO_SELECT(x, y)
+                                   ^
+/opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:367:31: note: in expansion of macro 'RUBY_MACRO_SELECT'
+ #define rb_data_object_get    RUBY_MACRO_SELECT(rb_data_object_get_2, RUBY_UNTYPED_DATA_WARNING)
+                               ^
+/opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:367:49: note: in expansion of macro 'rb_data_object_get_2'
+ #define rb_data_object_get    RUBY_MACRO_SELECT(rb_data_object_get_2, RUBY_UNTYPED_DATA_WARNING)
+                                                 ^
+/opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:275:34: note: in expansion of macro 'rb_data_object_get'
+     ((sval) = RBIMPL_CAST((type*)rb_data_object_get(obj)))
+                                  ^
+rubymain.cpp:88:2: note: in expansion of macro 'Data_Get_Struct'
+  Data_Get_Struct (self, Mapper_t, m);
+  ^
+/opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:275:56: warning: 'void* rb_data_object_get_warning(VALUE)' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+     ((sval) = RBIMPL_CAST((type*)rb_data_object_get(obj)))
+                                                        ^
+/opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/cast.h:36:29: note: in definition of macro 'RBIMPL_CAST'
+ # define RBIMPL_CAST(expr) (expr)
+                             ^
+rubymain.cpp:88:2: note: in expansion of macro 'Data_Get_Struct'
+  Data_Get_Struct (self, Mapper_t, m);
+  ^
+rubymain.cpp: In function 'VALUE mapper_size(VALUE)':
+/opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:365:31: warning: 'void* rb_data_object_get_warning(VALUE)' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+ #define rb_data_object_get_1  rb_data_object_get_warning
+                               ^
+/opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/cast.h:36:29: note: in definition of macro 'RBIMPL_CAST'
+ # define RBIMPL_CAST(expr) (expr)
+                             ^
+/opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:49:35: note: in expansion of macro 'rb_data_object_get_1'
+ #define RBIMPL_MACRO_SELECT(x, y) x ## y
+                                   ^
+/opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:50:35: note: in expansion of macro 'RBIMPL_MACRO_SELECT'
+ #define RUBY_MACRO_SELECT(x, y)   RBIMPL_MACRO_SELECT(x, y)
+                                   ^
+/opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:367:31: note: in expansion of macro 'RUBY_MACRO_SELECT'
+ #define rb_data_object_get    RUBY_MACRO_SELECT(rb_data_object_get_2, RUBY_UNTYPED_DATA_WARNING)
+                               ^
+/opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:367:49: note: in expansion of macro 'rb_data_object_get_2'
+ #define rb_data_object_get    RUBY_MACRO_SELECT(rb_data_object_get_2, RUBY_UNTYPED_DATA_WARNING)
+                                                 ^
+/opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:275:34: note: in expansion of macro 'rb_data_object_get'
+     ((sval) = RBIMPL_CAST((type*)rb_data_object_get(obj)))
+                                  ^
+rubymain.cpp:102:2: note: in expansion of macro 'Data_Get_Struct'
+  Data_Get_Struct (self, Mapper_t, m);
+  ^
+/opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:275:56: warning: 'void* rb_data_object_get_warning(VALUE)' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+     ((sval) = RBIMPL_CAST((type*)rb_data_object_get(obj)))
+                                                        ^
+/opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/cast.h:36:29: note: in definition of macro 'RBIMPL_CAST'
+ # define RBIMPL_CAST(expr) (expr)
+                             ^
+rubymain.cpp:102:2: note: in expansion of macro 'Data_Get_Struct'
+  Data_Get_Struct (self, Mapper_t, m);
+  ^
+linking shared-object fastfilereaderext.so
+
+current directory: /opt/metasploit-framework/embedded/lib/ruby/gems/3.4.0/gems/eventmachine-1.2.7/ext/fastfilereader
+make -j4 DESTDIR\= sitearchdir\=./.gem.20251006-90944-ne2x70 sitelibdir\=./.gem.20251006-90944-ne2x70 install
+/usr/bin/install -c -m 0755 fastfilereaderext.so ./.gem.20251006-90944-ne2x70
+
+current directory: /opt/metasploit-framework/embedded/lib/ruby/gems/3.4.0/gems/eventmachine-1.2.7/ext/fastfilereader
+make -j4 DESTDIR\= sitearchdir\=./.gem.20251006-90944-ne2x70 sitelibdir\=./.gem.20251006-90944-ne2x70 clean

@@ -1,0 +1,53 @@
+current directory: /opt/metasploit-framework/embedded/lib/ruby/gems/3.4.0/gems/nio4r-2.7.4/ext/nio4r
+/opt/metasploit-framework/embedded/bin/ruby extconf.rb
+checking for unistd.h... yes
+checking for rb_io_descriptor()... yes
+checking for linux/aio_abi.h... yes
+checking for linux/io_uring.h... no
+checking for sys/select.h... yes
+checking for port_event_t in poll.h... no
+checking for sys/epoll.h... yes
+checking for sys/event.h... no
+checking for port_event_t in port.h... no
+checking for sys/resource.h... yes
+creating Makefile
+
+current directory: /opt/metasploit-framework/embedded/lib/ruby/gems/3.4.0/gems/nio4r-2.7.4/ext/nio4r
+make -j4 DESTDIR\= sitearchdir\=./.gem.20251006-90944-o0nhwv sitelibdir\=./.gem.20251006-90944-o0nhwv clean
+
+current directory: /opt/metasploit-framework/embedded/lib/ruby/gems/3.4.0/gems/nio4r-2.7.4/ext/nio4r
+make -j4 DESTDIR\= sitearchdir\=./.gem.20251006-90944-o0nhwv sitelibdir\=./.gem.20251006-90944-o0nhwv
+compiling bytebuffer.c
+compiling monitor.c
+compiling nio4r_ext.c
+compiling selector.c
+selector.c: In function 'NIO_Selector_wakeup':
+selector.c:525:5: warning: ignoring return value of 'write', declared with attribute warn_unused_result [-Wunused-result]
+     write(selector->wakeup_writer, "\0", 1);
+     ^
+In file included from nio4r_ext.c:6:0:
+../libev/ev.c:2136:31: warning: 'ev_default_loop_ptr' initialized and declared 'extern'
+   EV_API_DECL struct ev_loop *ev_default_loop_ptr = 0; /* needs to be initialised to make it a definition despite extern */
+                               ^
+../libev/ev.c: In function 'evpipe_write':
+../libev/ev.c:2798:11: warning: ignoring return value of 'write', declared with attribute warn_unused_result [-Wunused-result]
+           write (evpipe [1], &counter, sizeof (uint64_t));
+           ^
+../libev/ev.c:2810:11: warning: ignoring return value of 'write', declared with attribute warn_unused_result [-Wunused-result]
+           write (evpipe [1], &(evpipe [1]), 1);
+           ^
+../libev/ev.c: In function 'pipecb':
+../libev/ev.c:2831:11: warning: ignoring return value of 'read', declared with attribute warn_unused_result [-Wunused-result]
+           read (evpipe [1], &counter, sizeof (uint64_t));
+           ^
+../libev/ev.c:2845:11: warning: ignoring return value of 'read', declared with attribute warn_unused_result [-Wunused-result]
+           read (evpipe [0], &dummy, sizeof (dummy));
+           ^
+linking shared-object nio4r_ext.so
+
+current directory: /opt/metasploit-framework/embedded/lib/ruby/gems/3.4.0/gems/nio4r-2.7.4/ext/nio4r
+make -j4 DESTDIR\= sitearchdir\=./.gem.20251006-90944-o0nhwv sitelibdir\=./.gem.20251006-90944-o0nhwv install
+/usr/bin/install -c -m 0755 nio4r_ext.so ./.gem.20251006-90944-o0nhwv
+
+current directory: /opt/metasploit-framework/embedded/lib/ruby/gems/3.4.0/gems/nio4r-2.7.4/ext/nio4r
+make -j4 DESTDIR\= sitearchdir\=./.gem.20251006-90944-o0nhwv sitelibdir\=./.gem.20251006-90944-o0nhwv clean

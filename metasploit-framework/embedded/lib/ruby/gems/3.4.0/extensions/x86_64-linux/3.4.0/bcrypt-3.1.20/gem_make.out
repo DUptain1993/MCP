@@ -1,0 +1,26 @@
+current directory: /opt/metasploit-framework/embedded/lib/ruby/gems/3.4.0/gems/bcrypt-3.1.20/ext/mri
+/opt/metasploit-framework/embedded/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /opt/metasploit-framework/embedded/lib/ruby/gems/3.4.0/gems/bcrypt-3.1.20/ext/mri
+make -j4 DESTDIR\= sitearchdir\=./.gem.20251006-90944-t18dd7 sitelibdir\=./.gem.20251006-90944-t18dd7 clean
+
+current directory: /opt/metasploit-framework/embedded/lib/ruby/gems/3.4.0/gems/bcrypt-3.1.20/ext/mri
+make -j4 DESTDIR\= sitearchdir\=./.gem.20251006-90944-t18dd7 sitelibdir\=./.gem.20251006-90944-t18dd7
+compiling bcrypt_ext.c
+compiling crypt_blowfish.c
+gcc -std=gnu11  -D__SKIP_GNU -I/opt/metasploit-framework/embedded/include -O3 -D_FORTIFY_SOURCE=2 -fstack-protector -O3 -g -pipe    -c -o x86.o x86.S
+compiling crypt_gensalt.c
+compiling wrapper.c
+wrapper.c:182:60: warning: 'struct crypt_data' declared inside parameter list
+ char *crypt_r(const char *key, const char *setting, struct crypt_data *data)
+                                                            ^
+wrapper.c:182:60: warning: its scope is only this definition or declaration, which is probably not what you want
+linking shared-object bcrypt_ext.so
+
+current directory: /opt/metasploit-framework/embedded/lib/ruby/gems/3.4.0/gems/bcrypt-3.1.20/ext/mri
+make -j4 DESTDIR\= sitearchdir\=./.gem.20251006-90944-t18dd7 sitelibdir\=./.gem.20251006-90944-t18dd7 install
+/usr/bin/install -c -m 0755 bcrypt_ext.so ./.gem.20251006-90944-t18dd7
+
+current directory: /opt/metasploit-framework/embedded/lib/ruby/gems/3.4.0/gems/bcrypt-3.1.20/ext/mri
+make -j4 DESTDIR\= sitearchdir\=./.gem.20251006-90944-t18dd7 sitelibdir\=./.gem.20251006-90944-t18dd7 clean

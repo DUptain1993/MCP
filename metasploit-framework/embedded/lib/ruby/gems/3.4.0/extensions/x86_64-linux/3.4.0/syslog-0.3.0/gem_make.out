@@ -1,0 +1,22 @@
+current directory: /opt/metasploit-framework/embedded/lib/ruby/gems/3.4.0/gems/syslog-0.3.0/ext/syslog
+/opt/metasploit-framework/embedded/bin/ruby extconf.rb
+checking for -llog... no
+checking for syslog.h... yes
+checking for openlog()... yes
+checking for setlogmask()... yes
+creating Makefile
+
+current directory: /opt/metasploit-framework/embedded/lib/ruby/gems/3.4.0/gems/syslog-0.3.0/ext/syslog
+make -j4 DESTDIR\= sitearchdir\=./.gem.20251006-90944-6pecyd sitelibdir\=./.gem.20251006-90944-6pecyd clean
+
+current directory: /opt/metasploit-framework/embedded/lib/ruby/gems/3.4.0/gems/syslog-0.3.0/ext/syslog
+make -j4 DESTDIR\= sitearchdir\=./.gem.20251006-90944-6pecyd sitelibdir\=./.gem.20251006-90944-6pecyd
+compiling syslog.c
+linking shared-object syslog_ext.so
+
+current directory: /opt/metasploit-framework/embedded/lib/ruby/gems/3.4.0/gems/syslog-0.3.0/ext/syslog
+make -j4 DESTDIR\= sitearchdir\=./.gem.20251006-90944-6pecyd sitelibdir\=./.gem.20251006-90944-6pecyd install
+/usr/bin/install -c -m 0755 syslog_ext.so ./.gem.20251006-90944-6pecyd
+
+current directory: /opt/metasploit-framework/embedded/lib/ruby/gems/3.4.0/gems/syslog-0.3.0/ext/syslog
+make -j4 DESTDIR\= sitearchdir\=./.gem.20251006-90944-6pecyd sitelibdir\=./.gem.20251006-90944-6pecyd clean

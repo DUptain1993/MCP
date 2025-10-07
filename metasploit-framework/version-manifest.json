@@ -1,0 +1,208 @@
+{
+  "manifest_format": 2,
+  "software": {
+    "cacerts": {
+      "locked_version": "2021-10-26",
+      "locked_source": {
+        "url": "https://curl.se/ca/cacert-2021-10-26.pem",
+        "sha256": "ae31ecb3c6e9ff3154cb7a55f017090448f88482f0e94ac927c0c67a1f33b9cf"
+      },
+      "source_type": "url",
+      "described_version": "2021-10-26",
+      "license": "MPL-2.0"
+    },
+    "zlib": {
+      "locked_version": "1.2.11",
+      "locked_source": {
+        "md5": "1c9f62f0778697a09d36121ead88e08e",
+        "url": "http://downloads.sourceforge.net/project/libpng/zlib/1.2.11/zlib-1.2.11.tar.gz"
+      },
+      "source_type": "url",
+      "described_version": "1.2.11",
+      "license": "Zlib"
+    },
+    "openssl": {
+      "locked_version": "1.1.1t",
+      "locked_source": {
+        "url": "https://www.openssl.org/source/openssl-1.1.1t.tar.gz",
+        "extract": "lax_tar",
+        "sha256": "8dee9b24bdb1dcbf0c3d1e9b02fb8f6bf22165e807f45adeb7c9677536859d3b"
+      },
+      "source_type": "url",
+      "described_version": "1.1.1t",
+      "license": "OpenSSL"
+    },
+    "libffi": {
+      "locked_version": "3.4.2",
+      "locked_source": {
+        "sha256": "540fb721619a6aba3bdeef7d940d8e9e0e6d2c193595bc243241b77ff9e93620",
+        "url": "https://github.com/libffi/libffi/releases/download/v3.4.2/libffi-3.4.2.tar.gz"
+      },
+      "source_type": "url",
+      "described_version": "3.4.2",
+      "license": "MIT"
+    },
+    "config_guess": {
+      "locked_version": "84f04b02a7e2fc8eaa9d52deee5f6d57b06fe447",
+      "locked_source": {
+        "git": "https://github.com/chef/config-mirror.git"
+      },
+      "source_type": "git",
+      "described_version": "master",
+      "license": "GPL-3.0 (with exception)"
+    },
+    "libyaml": {
+      "locked_version": "0.1.7",
+      "locked_source": {
+        "sha256": "8088e457264a98ba451a90b8661fcb4f9d6f478f7265d48322a196cec2480729",
+        "url": "http://pyyaml.org/download/libyaml/yaml-0.1.7.tar.gz"
+      },
+      "source_type": "url",
+      "described_version": "0.1.7",
+      "license": "MIT"
+    },
+    "jemalloc": {
+      "locked_version": "5.3.0",
+      "locked_source": {
+        "sha256": "2db82d1e7119df3e71b7640219b6dfe84789bc0537983c3b7ac4f7189aecfeaa",
+        "url": "https://github.com/jemalloc/jemalloc/releases/download/5.3.0/jemalloc-5.3.0.tar.bz2"
+      },
+      "source_type": "url",
+      "described_version": "5.3.0",
+      "license": "Unspecified"
+    },
+    "ruby": {
+      "locked_version": "3.4.4",
+      "locked_source": {
+        "sha256": "a0597bfdf312e010efd1effaa8d7f1d7833146fdc17950caa8158ffa3dcbfa85",
+        "url": "https://cache.ruby-lang.org/pub/ruby/3.4/ruby-3.4.4.tar.gz"
+      },
+      "source_type": "url",
+      "described_version": "3.4.4",
+      "license": "BSD-2-Clause"
+    },
+    "rubygems": {
+      "locked_version": "3.6.7",
+      "locked_source": {
+        "md5": "4e8c5641f8dc7b6cac5a4bb8d423174f",
+        "url": "http://production.cf.rubygems.org/rubygems/rubygems-3.6.7.tgz"
+      },
+      "source_type": "url",
+      "described_version": "3.6.7",
+      "license": "MIT"
+    },
+    "bundler": {
+      "locked_version": "2.6.7",
+      "locked_source": null,
+      "source_type": "project_local",
+      "described_version": "2.6.7",
+      "license": "MIT"
+    },
+    "libpcap": {
+      "locked_version": "1.6.2",
+      "locked_source": {
+        "url": "http://www.tcpdump.org/release/libpcap-1.6.2.tar.gz",
+        "md5": "5f14191c1a684a75532c739c2c4059fa"
+      },
+      "source_type": "url",
+      "described_version": "1.6.2",
+      "license": "Unspecified"
+    },
+    "pcaprub": {
+      "locked_version": "0.13.3",
+      "locked_source": null,
+      "source_type": "project_local",
+      "described_version": "0.13.3",
+      "license": "Unspecified"
+    },
+    "liblzma": {
+      "locked_version": "5.2.3",
+      "locked_source": {
+        "url": "http://tukaani.org/xz/xz-5.2.3.tar.gz",
+        "sha256": "71928b357d0a09a12a4b4c5fafca8c31c19b0e7d3b8ebb19622e96f26dbf28cb"
+      },
+      "source_type": "url",
+      "described_version": "5.2.3",
+      "license": "Public-Domain"
+    },
+    "libxml2": {
+      "locked_version": "2.9.10",
+      "locked_source": {
+        "sha256": "aafee193ffb8fe0c82d4afef6ef91972cbaf5feea100edc2f262750611b4be1f",
+        "url": "ftp://xmlsoft.org/libxml2/libxml2-2.9.10.tar.gz"
+      },
+      "source_type": "url",
+      "described_version": "2.9.10",
+      "license": "MIT"
+    },
+    "libxslt": {
+      "locked_version": "1.1.34",
+      "locked_source": {
+        "sha256": "98b1bd46d6792925ad2dfe9a87452ea2adebf69dcb9919ffd55bf926a7f93f7f",
+        "url": "ftp://xmlsoft.org/libxml2/libxslt-1.1.34.tar.gz"
+      },
+      "source_type": "url",
+      "described_version": "1.1.34",
+      "license": "MIT"
+    },
+    "ncurses": {
+      "locked_version": "6.2",
+      "locked_source": {
+        "sha256": "30306e0c76e0f9f1f0de987cf1c82a5c21e1ce6568b9227f7da5b71cbea86c9d",
+        "url": "https://ftp.gnu.org/gnu/ncurses/ncurses-6.2.tar.gz"
+      },
+      "source_type": "url",
+      "described_version": "6.2",
+      "license": "MIT"
+    },
+    "libedit": {
+      "locked_version": "20160903-3.1",
+      "locked_source": {
+        "sha256": "0ccbd2e7d46097f136fcb1aaa0d5bc24e23bb73f57d25bee5a852a683eaa7567",
+        "url": "http://www.thrysoee.dk/editline/libedit-20160903-3.1.tar.gz"
+      },
+      "source_type": "url",
+      "described_version": "20160903-3.1",
+      "license": "BSD-3-Clause"
+    },
+    "libuuid": {
+      "locked_version": "2.21",
+      "locked_source": {
+        "url": "https://www.kernel.org/pub/linux/utils/util-linux/v2.21/util-linux-2.21.tar.gz",
+        "md5": "4222aa8c2a1b78889e959a4722f1881a"
+      },
+      "source_type": "url",
+      "described_version": "2.21",
+      "license": "LGPL-2.1"
+    },
+    "postgresql": {
+      "locked_version": "13.6",
+      "locked_source": {
+        "sha256": "bafc7fa3d9d4da8fe71b84c63ba8bdfe8092935c30c0aa85c24b2c08508f67fc",
+        "url": "https://ftp.postgresql.org/pub/source/v13.6/postgresql-13.6.tar.bz2"
+      },
+      "source_type": "url",
+      "described_version": "13.6",
+      "license": "PostgreSQL"
+    },
+    "metasploit-framework": {
+      "locked_version": null,
+      "locked_source": {
+        "path": "/metasploit-framework"
+      },
+      "source_type": "path",
+      "described_version": null,
+      "license": "Unspecified"
+    },
+    "metasploit-framework-wrappers": {
+      "locked_version": "1.0.0",
+      "locked_source": null,
+      "source_type": "project_local",
+      "described_version": "1.0.0",
+      "license": "Unspecified"
+    }
+  },
+  "build_version": "6.4.92-20251006152252-1rapid7",
+  "build_git_revision": "3c9829c0bf67e70bfd8cebb1b2e0478c0fae4f55",
+  "license": "Unspecified"
+}

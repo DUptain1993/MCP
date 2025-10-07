@@ -1,0 +1,248 @@
+current directory: /opt/metasploit-framework/embedded/lib/ruby/gems/3.4.0/gems/byebug-11.1.3/ext/byebug
+/opt/metasploit-framework/embedded/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /opt/metasploit-framework/embedded/lib/ruby/gems/3.4.0/gems/byebug-11.1.3/ext/byebug
+make -j4 DESTDIR\= sitearchdir\=./.gem.20251006-90944-1hlcu6 sitelibdir\=./.gem.20251006-90944-1hlcu6 clean
+
+current directory: /opt/metasploit-framework/embedded/lib/ruby/gems/3.4.0/gems/byebug-11.1.3/ext/byebug
+make -j4 DESTDIR\= sitearchdir\=./.gem.20251006-90944-1hlcu6 sitelibdir\=./.gem.20251006-90944-1hlcu6
+compiling breakpoint.c
+compiling byebug.c
+compiling context.c
+compiling locker.c
+context.c: In function 'Context_dead':
+context.c:30:3: warning: 'rb_data_object_get_warning' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+   Data_Get_Struct(self, debug_context_t, context);
+   ^
+breakpoint.c: In function 'brkpt_enabled':
+context.c: In function 'byebug_context_create':
+context.c:75:3: warning: 'rb_data_object_wrap_warning' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:293): by TypedData [-Wdeprecated-declarations]
+   return Data_Wrap_Struct(cContext, context_mark, 0, context);
+   ^
+breakpoint.c:35:3: warning: 'rb_data_object_get_warning' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+   Data_Get_Struct(self, breakpoint_t, breakpoint);
+   ^
+context.c: In function 'context_dup':
+context.c:88:3: warning: 'rb_data_object_wrap_warning' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:293): by TypedData [-Wdeprecated-declarations]
+   return Data_Wrap_Struct(cContext, context_mark, 0, new_context);
+   ^
+breakpoint.c: In function 'brkpt_set_enabled':
+breakpoint.c:50:3: warning: 'rb_data_object_get_warning' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+   Data_Get_Struct(self, breakpoint_t, breakpoint);
+   ^
+breakpoint.c: In function 'brkpt_expr':
+breakpoint.c:66:3: warning: 'rb_data_object_get_warning' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+   Data_Get_Struct(self, breakpoint_t, breakpoint);
+   ^
+breakpoint.c: In function 'brkpt_set_expr':
+breakpoint.c:82:3: warning: 'rb_data_object_get_warning' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+   Data_Get_Struct(self, breakpoint_t, breakpoint);
+   ^
+breakpoint.c: In function 'brkpt_hit_condition':
+breakpoint.c:99:3: warning: 'rb_data_object_get_warning' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+   Data_Get_Struct(self, breakpoint_t, breakpoint);
+   ^
+context.c: In function 'Context_frame_binding':
+context.c:226:3: warning: 'rb_data_object_get_warning' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+   FRAME_SETUP;
+   ^
+breakpoint.c: In function 'brkpt_set_hit_condition':
+breakpoint.c:130:3: warning: 'rb_data_object_get_warning' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+   Data_Get_Struct(self, breakpoint_t, breakpoint);
+   ^
+breakpoint.c: In function 'brkpt_hit_count':
+breakpoint.c:155:3: warning: 'rb_data_object_get_warning' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+   Data_Get_Struct(self, breakpoint_t, breakpoint);
+   ^
+breakpoint.c: In function 'brkpt_hit_value':
+breakpoint.c:171:3: warning: 'rb_data_object_get_warning' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+   Data_Get_Struct(self, breakpoint_t, breakpoint);
+   ^
+breakpoint.c: In function 'brkpt_set_hit_value':
+breakpoint.c:187:3: warning: 'rb_data_object_get_warning' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+   Data_Get_Struct(self, breakpoint_t, breakpoint);
+   ^
+breakpoint.c: In function 'brkpt_id':
+breakpoint.c:203:3: warning: 'rb_data_object_get_warning' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+   Data_Get_Struct(self, breakpoint_t, breakpoint);
+   ^
+breakpoint.c: In function 'brkpt_pos':
+breakpoint.c:219:3: warning: 'rb_data_object_get_warning' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+   Data_Get_Struct(self, breakpoint_t, breakpoint);
+   ^
+breakpoint.c: In function 'brkpt_source':
+breakpoint.c:237:3: warning: 'rb_data_object_get_warning' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+   Data_Get_Struct(self, breakpoint_t, breakpoint);
+   ^
+breakpoint.c: In function 'brkpt_create':
+breakpoint.c:253:3: warning: 'rb_data_object_wrap_warning' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:293): by TypedData [-Wdeprecated-declarations]
+   return Data_Wrap_Struct(klass, mark_breakpoint, xfree, breakpoint);
+   ^
+byebug.c: In function 'line_event':
+breakpoint.c: In function 'brkpt_initialize':
+breakpoint.c:261:3: warning: 'rb_data_object_get_warning' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+   Data_Get_Struct(self, breakpoint_t, breakpoint);
+   ^
+byebug.c:260:3: warning: 'rb_data_object_get_warning' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+   EVENT_SETUP;
+   ^
+byebug.c: In function 'call_event':
+byebug.c:301:3: warning: 'rb_data_object_get_warning' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+   EVENT_SETUP;
+   ^
+breakpoint.c: In function 'check_breakpoint_by_hit_condition':
+breakpoint.c:356:3: warning: 'rb_data_object_get_warning' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+   Data_Get_Struct(rb_breakpoint, breakpoint_t, breakpoint);
+   ^
+byebug.c: In function 'return_event':
+byebug.c:334:3: warning: 'rb_data_object_get_warning' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+   EVENT_SETUP;
+   ^
+breakpoint.c: In function 'check_breakpoint_by_pos':
+breakpoint.c:396:3: warning: 'rb_data_object_get_warning' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+   Data_Get_Struct(rb_breakpoint, breakpoint_t, breakpoint);
+   ^
+breakpoint.c: In function 'check_breakpoint_by_method':
+breakpoint.c:413:3: warning: 'rb_data_object_get_warning' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+   Data_Get_Struct(rb_breakpoint, breakpoint_t, breakpoint);
+   ^
+byebug.c: In function 'end_event':
+byebug.c:385:3: warning: 'rb_data_object_get_warning' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+   EVENT_SETUP;
+   ^
+breakpoint.c: In function 'check_breakpoint_by_expr':
+breakpoint.c:436:3: warning: 'rb_data_object_get_warning' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+   Data_Get_Struct(rb_breakpoint, breakpoint_t, breakpoint);
+   ^
+byebug.c: In function 'raw_call_event':
+byebug.c:404:3: warning: 'rb_data_object_get_warning' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+   EVENT_SETUP;
+   ^
+byebug.c: In function 'raw_return_event':
+byebug.c:414:3: warning: 'rb_data_object_get_warning' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+   EVENT_SETUP;
+   ^
+byebug.c: In function 'raise_event':
+byebug.c:430:3: warning: 'rb_data_object_get_warning' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+   EVENT_SETUP;
+   ^
+byebug.c:439:5: warning: 'rb_data_object_get_warning' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+     Data_Get_Struct(pm_context, debug_context_t, new_dc);
+     ^
+byebug.c: In function 'Contexts':
+byebug.c:565:3: warning: 'rb_data_object_get_warning' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+   Data_Get_Struct(threads, threads_table_t, t_tbl);
+   ^
+byebug.c:571:5: warning: 'rb_data_object_get_warning' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+     Data_Get_Struct(context, debug_context_t, dc);
+     ^
+byebug.c: In function 'Stoppable':
+byebug.c:680:5: warning: 'rb_data_object_get_warning' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+     Data_Get_Struct(context, debug_context_t, dc);
+     ^
+context.c: In function 'Context_frame_class':
+context.c:240:3: warning: 'rb_data_object_get_warning' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+   FRAME_SETUP;
+   ^
+byebug.c: In function 'Debug_load':
+byebug.c:734:3: warning: 'rb_data_object_get_warning' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+   Data_Get_Struct(context, debug_context_t, dc);
+   ^
+context.c: In function 'Context_frame_file':
+context.c:256:3: warning: 'rb_data_object_get_warning' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+   FRAME_SETUP;
+   ^
+context.c: In function 'Context_frame_line':
+context.c:279:3: warning: 'rb_data_object_get_warning' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+   FRAME_SETUP;
+   ^
+context.c: In function 'Context_frame_method':
+context.c:297:3: warning: 'rb_data_object_get_warning' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+   FRAME_SETUP;
+   ^
+context.c: In function 'Context_frame_self':
+context.c:313:3: warning: 'rb_data_object_get_warning' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+   FRAME_SETUP;
+   ^
+compiling threads.c
+context.c: In function 'Context_ignored':
+context.c:330:3: warning: 'rb_data_object_get_warning' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+   Data_Get_Struct(self, debug_context_t, context);
+   ^
+context.c: In function 'Context_resume':
+context.c:345:3: warning: 'rb_data_object_get_warning' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+   Data_Get_Struct(self, debug_context_t, context);
+   ^
+context.c: In function 'Context_backtrace':
+context.c:369:3: warning: 'rb_data_object_get_warning' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+   Data_Get_Struct(self, debug_context_t, context);
+   ^
+context.c: In function 'Context_stop_reason':
+context.c:380:3: warning: 'rb_data_object_get_warning' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+   Data_Get_Struct(self, debug_context_t, context);
+   ^
+context.c: In function 'Context_step_into':
+context.c:417:3: warning: 'rb_data_object_get_warning' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+   Data_Get_Struct(self, debug_context_t, context);
+   ^
+context.c: In function 'Context_step_out':
+context.c:460:3: warning: 'rb_data_object_get_warning' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+   Data_Get_Struct(self, debug_context_t, context);
+   ^
+context.c: In function 'Context_step_over':
+context.c:490:3: warning: 'rb_data_object_get_warning' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+   Data_Get_Struct(self, debug_context_t, context);
+   ^
+context.c: In function 'Context_suspend':
+context.c:520:3: warning: 'rb_data_object_get_warning' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+   Data_Get_Struct(self, debug_context_t, context);
+   ^
+context.c: In function 'Context_switch':
+context.c:547:3: warning: 'rb_data_object_get_warning' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+   Data_Get_Struct(self, debug_context_t, context);
+   ^
+context.c: In function 'Context_is_suspended':
+context.c:569:3: warning: 'rb_data_object_get_warning' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+   Data_Get_Struct(self, debug_context_t, context);
+   ^
+context.c: In function 'Context_thnum':
+context.c:585:3: warning: 'rb_data_object_get_warning' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+   Data_Get_Struct(self, debug_context_t, context);
+   ^
+context.c: In function 'Context_thread':
+context.c:600:3: warning: 'rb_data_object_get_warning' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+   Data_Get_Struct(self, debug_context_t, context);
+   ^
+context.c: In function 'Context_tracing':
+context.c:615:3: warning: 'rb_data_object_get_warning' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+   Data_Get_Struct(self, debug_context_t, context);
+   ^
+context.c: In function 'Context_set_tracing':
+context.c:630:3: warning: 'rb_data_object_get_warning' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+   Data_Get_Struct(self, debug_context_t, context);
+   ^
+threads.c: In function 'create_threads_table':
+threads.c:56:3: warning: 'rb_data_object_wrap_warning' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:293): by TypedData [-Wdeprecated-declarations]
+   return Data_Wrap_Struct(cThreadsTable, t_tbl_mark, t_tbl_free, t_tbl);
+   ^
+threads.c: In function 'cleanup_dead_threads':
+threads.c:105:3: warning: 'rb_data_object_get_warning' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+   Data_Get_Struct(threads, threads_table_t, t_tbl);
+   ^
+threads.c: In function 'thread_context_lookup':
+threads.c:117:3: warning: 'rb_data_object_get_warning' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+   Data_Get_Struct(threads, threads_table_t, t_tbl);
+   ^
+threads.c: In function 'Lock':
+threads.c:208:3: warning: 'rb_data_object_get_warning' is deprecated (declared at /opt/metasploit-framework/embedded/include/ruby-3.4.0/ruby/internal/core/rdata.h:325): by TypedData [-Wdeprecated-declarations]
+   Data_Get_Struct(context, debug_context_t, dc);
+   ^
+linking shared-object byebug/byebug.so
+
+current directory: /opt/metasploit-framework/embedded/lib/ruby/gems/3.4.0/gems/byebug-11.1.3/ext/byebug
+make -j4 DESTDIR\= sitearchdir\=./.gem.20251006-90944-1hlcu6 sitelibdir\=./.gem.20251006-90944-1hlcu6 install
+/usr/bin/install -c -m 0755 byebug.so ./.gem.20251006-90944-1hlcu6/byebug
+
+current directory: /opt/metasploit-framework/embedded/lib/ruby/gems/3.4.0/gems/byebug-11.1.3/ext/byebug
+make -j4 DESTDIR\= sitearchdir\=./.gem.20251006-90944-1hlcu6 sitelibdir\=./.gem.20251006-90944-1hlcu6 clean
