@@ -1,9 +1,0 @@
-Name: libecpg
-Description: PostgreSQL libecpg library
-Url: https://www.postgresql.org/
-Version: 13.6
-Requires: 
-Requires.private: libpq libpgtypes
-Cflags: -I/opt/metasploit-framework/embedded/include
-Libs: -L/opt/metasploit-framework/embedded/lib -lecpg
-Libs.private: -L/opt/metasploit-framework/embedded/lib -lpgcommon -lpgport -lm
